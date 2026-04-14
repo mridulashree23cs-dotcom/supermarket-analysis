@@ -1,0 +1,6 @@
+import pandas as pd
+
+data = pd.read_csv("sales.csv")
+
+print("Total Sales:", data["Sales"].sum())
+print("Top Product:", data.groupby("Product")["Sales"].sum().idxmax())

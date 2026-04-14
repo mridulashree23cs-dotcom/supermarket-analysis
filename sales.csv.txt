@@ -1,0 +1,5 @@
+Product,Sales
+Milk,500
+Bread,300
+Eggs,700
+Milk,400
